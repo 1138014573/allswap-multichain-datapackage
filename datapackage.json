@@ -1,0 +1,71 @@
+{
+  "name": "allswap-multichain-address-validation",
+  "title": "Multi-Chain Cryptographic Address & Memo Validation Dataset",
+  "description": "CC-BY-4.0 dataset of deterministic address validation regexes, checksum algorithms, and mandatory destination memo rules across major blockchain families.",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "homepage": "https://fairsharing.org/9493",
+  "keywords": [
+    "blockchain",
+    "cryptography",
+    "address-validation",
+    "anti-phishing",
+    "web3-security"
+  ],
+  "contributors": [
+    {
+      "title": "AllSwap Protocol Core Team",
+      "role": "author",
+      "path": "https://allswap.io/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "chain-validation-rules",
+      "path": "data/chain-validation-rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "network_id",
+            "type": "string",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "network_name",
+            "type": "string",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "checksum_algorithm",
+            "type": "string",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "memo_required_for_exchange",
+            "type": "boolean",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "regex_pattern",
+            "type": "string",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "sample_valid_address",
+            "type": "string",
+            "constraints": { "required": true }
+          }
+        ]
+      }
+    }
+  ]
+}
